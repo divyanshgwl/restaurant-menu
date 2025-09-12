@@ -1,151 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Restaurant Menu</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fusion Chaats & Toasts Menu</title>
   <style>
-    * {
-      box-sizing: border-box;
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
       padding: 0;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      background-color: #fff8f0;
-      padding: 20px;
+      background-color: #f8f8f8;
       color: #333;
     }
 
     header {
+      background-color: #ff7043;
+      color: white;
+      padding: 1rem;
       text-align: center;
-      margin-bottom: 30px;
     }
 
-    header h1 {
-      font-size: 2em;
-      color: #d35400;
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
     }
 
-    header p {
-      font-size: 1em;
-      color: #666;
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 1rem;
+      gap: 1rem;
     }
 
-    .menu-section {
-      margin-bottom: 30px;
+    .menu-item {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1rem;
+      width: 100%;
+      max-width: 300px;
+      box-sizing: border-box;
     }
 
-    .menu-section h2 {
-      font-size: 1.5em;
-      margin-bottom: 10px;
-      border-bottom: 2px solid #d35400;
-      display: inline-block;
-      padding-bottom: 5px;
-    }
-
-    ul {
-      list-style-type: none;
-      margin-top: 10px;
-    }
-
-    li {
-      padding: 10px 0;
-      font-size: 1.1em;
+    .menu-item h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.5rem;
+      color: #ff7043;
       display: flex;
       justify-content: space-between;
-      border-bottom: 1px solid #eee;
+      align-items: center;
     }
 
-    li strong {
-      flex: 1;
+    .price {
+      font-size: 1rem;
+      color: #333;
+      background-color: #ffe0b2;
+      padding: 2px 8px;
+      border-radius: 4px;
     }
 
-    li span {
-      color: #d35400;
-      font-weight: bold;
+    .menu-item p {
+      font-size: 0.95rem;
+      margin: 0;
+      color: #555;
     }
 
-    footer {
-      text-align: center;
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #888;
+    @media (min-width: 600px) {
+      .menu-item {
+        width: calc(50% - 2rem);
+      }
     }
 
-    /* Mobile Responsiveness */
-    @media (max-width: 600px) {
-      body {
-        padding: 10px;
-      }
-
-      header h1 {
-        font-size: 1.5em;
-      }
-
-      .menu-section h2 {
-        font-size: 1.2em;
-      }
-
-      li {
-        font-size: 1em;
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      li span {
-        align-self: flex-end;
+    @media (min-width: 900px) {
+      .menu-item {
+        width: calc(33.333% - 2rem);
       }
     }
   </style>
 </head>
 <body>
+
   <header>
-    <h1>🍽️ My Restaurant</h1>
-    <p>Welcome! Please browse our delicious menu.</p>
+    <h1>🌶️ Fusion Chaats & Toasts Menu 🥑</h1>
   </header>
 
-  <main>
-    <section class="menu-section">
-      <h2>Starters</h2>
-      <ul>
-        <li><strong>Bruschetta</strong> <span>$6</span></li>
-        <li><strong>Garlic Bread</strong> <span>$5</span></li>
-        <li><strong>Soup of the Day</strong> <span>$7</span></li>
-      </ul>
-    </section>
+  <div class="menu-container">
+    <div class="menu-item">
+      <h2>Kurkure Chaat <span class="price">₹70</span></h2>
+      <p>Spicy, tangy, and crunchy! Kurkure tossed with onions, tomatoes, chutneys, and masala.</p>
+    </div>
+    <div class="menu-item">
+      <h2>Cheese Chips Chaat <span class="price">₹90</span></h2>
+      <p>Classic chips smothered in cheesy goodness, topped with fresh veggies and signature spices.</p>
+    </div>
+    <div class="menu-item">
+      <h2>Gathiya Chaat <span class="price">₹60</span></h2>
+      <p>Gujarati-style gathiya with a twist — mixed with chutneys, onions, sev, and coriander.</p>
+    </div>
+    <div class="menu-item">
+      <h2>Mexican Bhel <span class="price">₹80</span></h2>
+      <p>A fusion of bhel puri and Mexican salsa — crunchy corn, beans, nacho bits, and zesty dressing.</p>
+    </div>
+    <div class="menu-item">
+      <h2>Nachos Chaat <span class="price">₹100</span></h2>
+      <p>Nachos loaded with Indian-style toppings — tangy chutneys, veggies, cheese, and jalapeños.</p>
+    </div>
+    <div class="menu-item">
+      <h2>Avocado Toast <span class="price">₹120</span></h2>
+      <p>Creamy mashed avocado on toasted multigrain bread, garnished with chili flakes and olive oil.</p>
+    </div>
+  </div>
 
-    <section class="menu-section">
-      <h2>Main Courses</h2>
-      <ul>
-        <li><strong>Grilled Chicken</strong> <span>$15</span></li>
-        <li><strong>Pasta Alfredo</strong> <span>$14</span></li>
-        <li><strong>Veggie Burger</strong> <span>$13</span></li>
-      </ul>
-    </section>
-
-    <section class="menu-section">
-      <h2>Desserts</h2>
-      <ul>
-        <li><strong>Cheesecake</strong> <span>$8</span></li>
-        <li><strong>Tiramisu</strong> <span>$9</span></li>
-      </ul>
-    </section>
-
-    <section class="menu-section">
-      <h2>Beverages</h2>
-      <ul>
-        <li><strong>Espresso</strong> <span>$3</span></li>
-        <li><strong>Lemonade</strong> <span>$4</span></li>
-        <li><strong>Fresh Juice</strong> <span>$5</span></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2025 My Restaurant. All rights reserved.</p>
-  </footer>
 </body>
 </html>
