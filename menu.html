@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Fusion Chaats & Toasts Menu</title>
   <style>
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       margin: 0;
       padding: 0;
-      background-color: #f8f8f8;
+      background: #fff8f0;
       color: #333;
     }
 
     header {
       background-color: #ff7043;
       color: white;
-      padding: 1rem;
+      padding: 1.5rem 1rem;
       text-align: center;
     }
 
@@ -25,56 +25,56 @@
       font-size: 1.8rem;
     }
 
-    .menu-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      padding: 1rem;
-      gap: 1rem;
+    .menu-section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
     }
 
     .menu-item {
-      background-color: white;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-      padding: 1rem;
-      width: 100%;
-      max-width: 300px;
-      box-sizing: border-box;
+      border-bottom: 1px solid #ddd;
+      padding: 1rem 0;
     }
 
-    .menu-item h2 {
-      font-size: 1.2rem;
-      margin: 0 0 0.5rem;
-      color: #ff7043;
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
     }
 
-    .price {
+    .item-name {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #d84315;
+    }
+
+    .item-price {
       font-size: 1rem;
-      color: #333;
+      color: #444;
       background-color: #ffe0b2;
       padding: 2px 8px;
       border-radius: 4px;
     }
 
-    .menu-item p {
+    .item-desc {
+      margin-top: 5px;
       font-size: 0.95rem;
-      margin: 0;
       color: #555;
     }
 
-    @media (min-width: 600px) {
-      .menu-item {
-        width: calc(50% - 2rem);
+    @media (max-width: 500px) {
+      .item-header {
+        flex-direction: column;
+        align-items: flex-start;
       }
-    }
 
-    @media (min-width: 900px) {
-      .menu-item {
-        width: calc(33.333% - 2rem);
+      .item-price {
+        margin-top: 4px;
       }
     }
   </style>
@@ -85,31 +85,56 @@
     <h1>🌶️ Fusion Chaats & Toasts Menu 🥑</h1>
   </header>
 
-  <div class="menu-container">
+  <div class="menu-section">
+
     <div class="menu-item">
-      <h2>Kurkure Chaat <span class="price">₹70</span></h2>
-      <p>Spicy, tangy, and crunchy! Kurkure tossed with onions, tomatoes, chutneys, and masala.</p>
+      <div class="item-header">
+        <div class="item-name">Kurkure Chaat</div>
+        <div class="item-price">₹70</div>
+      </div>
+      <div class="item-desc">Spicy, tangy, and crunchy! Kurkure tossed with onions, tomatoes, chutneys, and masala.</div>
     </div>
+
     <div class="menu-item">
-      <h2>Cheese Chips Chaat <span class="price">₹90</span></h2>
-      <p>Classic chips smothered in cheesy goodness, topped with fresh veggies and signature spices.</p>
+      <div class="item-header">
+        <div class="item-name">Cheese Chips Chaat</div>
+        <div class="item-price">₹90</div>
+      </div>
+      <div class="item-desc">Classic chips smothered in cheesy goodness, topped with fresh veggies and signature spices.</div>
     </div>
+
     <div class="menu-item">
-      <h2>Gathiya Chaat <span class="price">₹60</span></h2>
-      <p>Gujarati-style gathiya with a twist — mixed with chutneys, onions, sev, and coriander.</p>
+      <div class="item-header">
+        <div class="item-name">Gathiya Chaat</div>
+        <div class="item-price">₹60</div>
+      </div>
+      <div class="item-desc">Gujarati-style gathiya with a twist — mixed with chutneys, onions, sev, and coriander.</div>
     </div>
+
     <div class="menu-item">
-      <h2>Mexican Bhel <span class="price">₹80</span></h2>
-      <p>A fusion of bhel puri and Mexican salsa — crunchy corn, beans, nacho bits, and zesty dressing.</p>
+      <div class="item-header">
+        <div class="item-name">Mexican Bhel</div>
+        <div class="item-price">₹80</div>
+      </div>
+      <div class="item-desc">A fusion of bhel puri and Mexican salsa — crunchy corn, beans, nacho bits, and zesty dressing.</div>
     </div>
+
     <div class="menu-item">
-      <h2>Nachos Chaat <span class="price">₹100</span></h2>
-      <p>Nachos loaded with Indian-style toppings — tangy chutneys, veggies, cheese, and jalapeños.</p>
+      <div class="item-header">
+        <div class="item-name">Nachos Chaat</div>
+        <div class="item-price">₹100</div>
+      </div>
+      <div class="item-desc">Nachos loaded with Indian-style toppings — tangy chutneys, veggies, cheese, and jalapeños.</div>
     </div>
+
     <div class="menu-item">
-      <h2>Avocado Toast <span class="price">₹120</span></h2>
-      <p>Creamy mashed avocado on toasted multigrain bread, garnished with chili flakes and olive oil.</p>
+      <div class="item-header">
+        <div class="item-name">Avocado Toast</div>
+        <div class="item-price">₹120</div>
+      </div>
+      <div class="item-desc">Creamy mashed avocado on toasted multigrain bread, garnished with chili flakes and olive oil.</div>
     </div>
+
   </div>
 
 </body>
